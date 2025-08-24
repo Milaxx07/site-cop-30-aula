@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programaçao</title>
+</head>
+<body>
+    <h1>Programação da Cop 30</h1>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">index</a></li>
+                <li><a href="programacao.html">programação</a></li>
+                <li><a href="belem.html">Belém</a></li>
+                <li><a href="contato.html">contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <table border="1">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Evento</th>
+            <th>Local</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>10/11/2025</th>
+                <th>Abertura oficial</th>
+                <th>Hangar convenções</th>
+            </tr>
+            <tr>
+                <th>11/11/2025</th>
+                <th>Painel sobre Amazônia</th>
+                <th>Auditório verde</th>
+            </tr>
+        </tbody>
+    </table>
+
+    <!--Div da imagem do hangar-->
+    <div class="imagem-hangar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Vista_Frontal_Hangar_Bel%C3%A9m.jpg">
+    </div>
+
+    <!--Div do botão da localização do hangar-->
+    <div class="botao-loc">
+       <a href="https://maps.app.goo.gl/65bhYw4MAjpC57iP9" target="_blank">
+         <button>Localização</button>
+       </a>
+    </div>
+
+    <style>
+        body{
+            background-color: aquamarine;
+        }
+
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(12, 77, 10);
+            color: white;
+            border-radius: 25px;
+            text-align: center;
+            width: fit-content;
+            margin: 15px auto;
+            padding: 8px 15px;
+        }
+        
+        .imagem-hangar{
+            width: 600px;
+            height: 520px; 
+            margin: 20px auto;   
+        }
+        
+        .imagem-hangar img{
+            width: 600px;
+            height: 520px;
+            border-radius: 36px;
+            display: block;
+            margin: 0 auto;         
+        }
+
+        .botao-loc{
+            margin-top: 30px;
+            margin: 20px auto;
+        }
+
+        .botao-loc a{
+            text-decoration: none;
+            outline: none;
+        }
+
+        .botao-loc button{
+            background-color: rgb(12, 77, 10);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            transition: 0.3s;
+            border-radius: 26px;
+            display: block;
+            margin: 0 auto;
+
+        }
+
+        .botao-loc button:hover{
+            background-color: rgb(15, 211, 8);
+            transform: scale(1.05);
+        }
+
+        table {
+           width: 80%;               
+           margin: 20px auto;       
+           border-collapse: collapse; 
+           font-family: Arial, sans-serif;
+           box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+        }
+
+
+       table thead th {
+          background-color: #0c4d0a; 
+          color: white;             
+          padding: 12px;            
+          text-align: center;
+          border: 1px solid #0c4d0a; 
+        }
+
+
+      table tbody td {
+          padding: 10px;
+          text-align: center;
+          border: 1px solid #0c4d0a;
+          background-color: #e0f2e0; 
+        }
+ 
+
+      table tbody tr:nth-child(even) td {
+         background-color: #c8e6c9;
+        }
+
+
+      table tbody tr:hover td {
+        background-color: #a5d6a7;
+        transition: 0.3s;
+    }
+     
+    </style>
+</body>
+</html>

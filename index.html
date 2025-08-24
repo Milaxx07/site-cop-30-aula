@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cop 30 - Página Inicial</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: aquamarine;
+        }
+
+        header {
+            background-color: rgb(12, 77, 10);
+            padding: 15px 0;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header ul li {
+            margin: 0 15px;
+        }
+
+        header ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .hero {
+            text-align: center;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/73/Vista_Frontal_Hangar_Bel%C3%A9m.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 10px 0 20px 0;
+        }
+
+        .hero button {
+            background-color: rgb(12, 77, 10);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #065b02;
+            transform: scale(1.05);
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px auto;
+            max-width: 1000px;
+        }
+
+        .card {
+            background-color: #e0f2e0;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px;
+            width: 250px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: rgb(12, 77, 10);
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        .card button {
+            margin-top: 10px;
+            background-color: rgb(12, 77, 10);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background-color: #065b02;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: rgb(12, 77, 10);
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 800px){
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="programacao.html">Programação</a></li>
+        <li><a href="belem.html">Belém</a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul>
+</header>
+
+<div class="hero">
+    <h1>Cop 30</h1>
+    <p>Conectando pessoas e conhecimentos na Amazônia</p>
+    <button onclick="window.location.href='programacao.html'">Veja a Programação</button>
+</div>
+
+<div class="cards">
+    <div class="card">
+        <h3>Pontos turísticos</h3>
+        <p>Conheça Belém</p>
+        <button onclick="window.location.href='belem.html'">Conhecer</button>
+    </div>
+    <div class="card">
+        <h3>Abertura Oficial</h3>
+        <p>Dia 10/11/2025 no Hangar Convenções</p>
+        <button onclick="window.location.href='programacao.html'">Detalhes</button>
+    </div>
+    <div class="card">
+        <h3>Contato</h3>
+        <p>Fale conosco para mais informações e inscrições.</p>
+        <button onclick="window.location.href='contato.html'">Enviar Mensagem</button>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Cop 30 - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
